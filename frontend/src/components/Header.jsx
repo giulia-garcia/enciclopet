@@ -38,8 +38,15 @@ const LOGO_URL =
       </div>
 
       <div className="header-right">
+        <a
+          className="header-link-api"
+          href="https://docs.thedogapi.com/"
+          target="_blank"
+        >
+          TheDogAPI
+        </a>
         <span className="greeting">
-          {isLoggedIn && userName ? `Seja bem-vindo, ${userName}!` : "Olá!"}
+          {isLoggedIn && userName ? `Seja bem-vindo, ${userName}!` : ""}
         </span>
 
         {isLoggedIn && (

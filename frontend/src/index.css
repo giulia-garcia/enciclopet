@@ -69,6 +69,16 @@ h1, h2, h3, .site-title {
   cursor: pointer;
 }
 
+.header-link-api {
+  margin-left: 16px;
+  color: #7d5a4f;
+  text-decoration: none;
+  border: 1px solid #d9c7b8;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
 /* FOOTER */
 .main-footer {
   text-align: center;

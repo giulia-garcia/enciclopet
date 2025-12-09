@@ -3,5 +3,10 @@
     "id": "1765320527910",
     "email": "giulia.garcia@tech4h.com.br",
     "password": "$2b$10$nuSmtoTxp4yPv5K8.S0/ZeZYLZTtX/lB3AiCgPPahovo4hQAFTrgS"
+  },
+  {
+    "id": "1765322441395",
+    "email": "teste@gmail.com",
+    "password": "$2b$10$8jsnMfZEqwyz/kwtZdchy.DeY5qE4svmElwLSBpVnxJ1xhArhHT1a"
   }
 ]
