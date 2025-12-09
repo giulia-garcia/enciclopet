@@ -1,0 +1,255 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #FAF8F4;
+  color: #4C3B30;
+}
+
+h1, h2, h3, .site-title {
+  font-family: 'Playfair Display', serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px 32px 32px;
+}
+
+/* HEADER */
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 32px;
+  border-bottom: 1px solid #C6D5C3; /* borda natural */
+  background: #FFF;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.site-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #4C3B30;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.greeting {
+  color: #4C3B30;
+}
+
+.btn-logout,
+.header-logout {
+  background: #D9C5A3; 
+  color: #4C3B30;
+  border: 1px solid #C6B59A;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.main-footer {
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #C6D5C3;
+  background: #F5F1EB; /* areia suave */
+  font-size: 13px;
+  color: #4C3B30;
+}
+
+/* DASHBOARD */
+.pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  justify-items: center;
+  margin-top: 40px;
+}
+
+/* CARD */
+.pet-card {  
+  width: 260px;
+  background: #F5F1EB;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #C6D5C3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 360px;
+}
+
+/* BOTÕES CARD */
+.pet-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 10px;
+  padding-bottom: 6px;
+}
+
+/* IMAGEM */
+.pet-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* TÍTULO */
+.pet-name {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 6px 0;
+  color: #4C3B30;
+}
+
+/* INFOS API */
+.pet-breed,
+.pet-info {
+  font-size: 13px;
+  margin: 3px 0;
+  max-width: 220px;
+  word-wrap: break-word;
+  color: #4C3B30;
+}
+
+.pet-info strong,
+.pet-breed strong {
+  font-weight: 700;
+  color: #4C3B30;
+}
+
+/* BOTÕES */
+.btn-edit {
+  background: #A6C4A0;
+  border: 1px solid #90B08B;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #8D6748; 
+  border: 1px solid #7A573D;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-cadastrar {
+  background: #A6C4A0;
+  color: #24351F;
+  border: 1px solid #90B08B;
+  padding: 12px 26px;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+}
+
+/* FORMS */
+.page {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 24px 28px;
+  background: #F5F1EB;
+  border-radius: 12px;
+  border: 1px solid #C6D5C3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #4C3B30;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4C3B30;
+}
+
+.field input,
+.field select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #C6D5C3;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.page button {
+  background: #A6C4A0;
+  color: #24351F;
+  border: 1px solid #90B08B;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+/* MENSAGENS API */
+.feedback {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.feedback-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.feedback-error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
